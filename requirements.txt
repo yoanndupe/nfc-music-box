@@ -1,0 +1,24 @@
+# NFC Music Player - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+RPi.GPIO>=0.7.0
+spidev>=3.5
+mfrc522>=0.0.7
+pi-rc522>=2.0.0
+
+# Audio playback
+mpg123>=1.0.0
+python-mpg123>=0.3.2
+pydub>=0.25.1
+
+# For alternative approach (if PN532 library issues)
+libnfc>=1.8.0
+ndef>=0.5.3
+
+# Optional: For USB DAC support
+pyalsaaudio>=0.9.0
+
+# For web radio (future)
+requests>=2.28.0
+pytz>=2022.7.1
